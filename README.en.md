@@ -77,4 +77,4 @@ Additional validation records that could be published:
 <tr><td><img src="pcb_görsel.jpg" width="400" alt="Front view of the board"></td><td><img src="pcb_görsel2.jpg" width="400" alt="Back view of the board"></td></tr>
 </table>
 
-[Mert Uzun - Project Portfolio](https://github.com/mertuzun41/Projeler/blob/main/README.en.md) | [LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308)
+[Mert Uzun - Project Portfolio](https://github.com/mertuzun41/Projeler/blob/main/README.en.md) | [LinkedIn](https://www.linkedin.com/in/mertuzun41/)

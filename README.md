@@ -77,5 +77,5 @@ Yayımlanabilecek ek doğrulama kayıtları:
 <tr><td><img src="pcb_görsel.jpg" width="400" alt="Kartın ön görünümü"></td><td><img src="pcb_görsel2.jpg" width="400" alt="Kartın arka görünümü"></td></tr>
 </table>
 
-[Mert Uzun - Proje Portfolyosu](https://github.com/mertuzun41/Projeler) | [LinkedIn](https://www.linkedin.com/in/mert-uzun-b74459308)
+[Mert Uzun - Proje Portfolyosu](https://github.com/mertuzun41/Projeler) | [LinkedIn](https://www.linkedin.com/in/mertuzun41/)
 
